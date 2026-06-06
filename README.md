@@ -117,3 +117,7 @@ See [`SKILL.md`](./SKILL.md) for the full tool reference with parameters and usa
 ## License
 
 MIT
+
+---
+
+Built by NoVa AI — Your Data. Your Rules. Your AI.
