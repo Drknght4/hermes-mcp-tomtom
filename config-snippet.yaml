@@ -1,0 +1,18 @@
+# TomTom Maps MCP server configuration for Hermes-Agent
+# Add this block to your ~/.hermes/config.yaml under mcp_servers:
+
+mcp_servers:
+  tomtom:
+    url: https://mcp.tomtom.com/maps
+    headers:
+      tomtom-api-key: ${TOMTOM_API_KEY}    # Interpolated from ~/.hermes/.env at runtime
+    # tomtom-maps-backend: tomtom-orbis-maps  # Uncomment for Orbis Maps (next-gen platform)
+    timeout: 120
+    connect_timeout: 60
+
+# The ${TOMTOM_API_KEY} syntax is resolved by Hermes at connection time
+# from environment variables loaded via ~/.hermes/.env.
+#
+# NEVER hardcode your API key directly in config.yaml.
+# Instead, store it in ~/.hermes/.env:
+#   TOMTOM_API_KEY=your_actual_key_here

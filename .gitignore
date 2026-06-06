@@ -1,0 +1,12 @@
+# API keys — never commit real keys
+.env
+
+# OS / editor
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
